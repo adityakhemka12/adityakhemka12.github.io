@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "At Oxford, I have taught across Undergraduate, Masters, MBA and Diploma Programs. I am part of Stanford University&#39;s Bing Overseas Study Program at Oxford. Where available, evaluation scores and reports are linked. I was awarded the Oxford Saïd Teaching Excellence Award for Teaching Assistance in 2026.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
         },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
