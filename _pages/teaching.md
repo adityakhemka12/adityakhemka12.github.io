@@ -2,10 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: At Oxford, I have taught across Undergraduate, Masters, MBA and Diploma Programs. I am part of Stanford University's Bing Overseas Study Program at Oxford. Where available, evaluation scores and reports are linked.
-
-I was awarded the Oxford Saïd Teaching Excellence Award for Teaching Assistance in 2026.
-
+description: At Oxford, I have taught across Undergraduate, Masters, MBA and Diploma Programs. I am part of Stanford University's Bing Overseas Study Program at Oxford. Where available, evaluation scores and reports are linked. I was awarded the Oxford Saïd Teaching Excellence Award for Teaching Assistance in 2026.
 nav: true
 nav_order: 5
 giscus_comments: false
